@@ -1,6 +1,6 @@
 # DESIGN.md: full benchmark design
 
-Project: *Robustness of Classical Classification Algorithms to Label Noise: An Empirical Benchmark*.
+Project: *Robustness of Classical Classification Algorithms to Label Noise*.
 This file records every design decision of the full run. It was written and committed **before**
 any full-run model was fitted. The only results seen before writing it are the pilot runs (3 and 6
 datasets, November) and the clean (0% noise) screening of rule 5 below. Changes made after the
