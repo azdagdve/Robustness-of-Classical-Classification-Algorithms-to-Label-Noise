@@ -104,10 +104,6 @@ all three sets (`sensitivity_ranks.csv`).
 8. **sick has a feature (TBG) with no observed values**; the imputer drops it (scikit-learn UserWarning, 2,160 times in the Stage A log; harmless).
 9. **DESIGN.md counting error:** the first commit said 13 binary / 7 multi-class; the correct split is 14 / 6 (amendment `1b32ea9`, dataset list unchanged).
 10. Deviations from FULL_RUN_TASK.md: raw results are saved per (dataset, seed, classifier group) (`results/full/raw/raw_<dataset>_s<seed>_<group>.csv`), not one file per dataset, so stages and seeds could be added without rerunning. The new noise rule lives in a new module `noise_matched.py` so that the pilot's `noise.py` stays unchanged. Additional outputs not requested: `full_seed_sd_by_dataset.csv`, `tables/tests_all.csv`, `tables/table_minority_share.*`, `tables/table_effective_noise.*`, Stage A snapshot.
-11. Git commits use a placeholder author ("Label-noise project", noreply@example.com) because no git identity was configured; change with `git commit --amend --reset-author` if needed. The pilot files and unrelated files in the project folder are not committed.
 
-## Files to bring back
-- `benchmark/REPORT.md`, `benchmark/DESIGN.md`
-- `benchmark/results/full/*.csv` (full_datasets, dataset_selection, screening_clean, full_summary, full_robustness, full_seed_summary, full_seed_sd_by_dataset, full_raw (10 MB)) and `environment.txt`, `run_log.txt`
-- `benchmark/results/full/tables/*` (CSV + `.tex`)
-- `benchmark/figures/full/*` (PNG 300 dpi + PDF): fig1_degradation, fig2_per_dataset_symmetric / _class_dependent, fig3_cd_diagrams, fig4_heatmap_ela40, fig5_h3_paired_differences, fig6_rq2_traits, fig7_rq3_hyperparameters
+
+
