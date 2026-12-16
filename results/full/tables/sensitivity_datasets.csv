@@ -1,0 +1,61 @@
+subset,dataset,included,min_clean_bal_acc_main
+all datasets (reference),GesturePhaseSegmentationProcessed,True,0.3425175478450108
+all datasets (reference),analcatdata_authorship,True,0.912038136267604
+all datasets (reference),banknote-authentication,True,0.8357846802799348
+all datasets (reference),blood-transfusion-service-center,True,0.5465254803675856
+all datasets (reference),breast-w,True,0.9226657167883876
+all datasets (reference),cylinder-bands,True,0.6631079053407244
+all datasets (reference),diabetes,True,0.6788972746331237
+all datasets (reference),dresses-sales,True,0.499671592775041
+all datasets (reference),kc1,True,0.5726533343281526
+all datasets (reference),pc1,True,0.5532685380610666
+all datasets (reference),pc4,True,0.6555637400793651
+all datasets (reference),qsar-biodeg,True,0.7467847436336644
+all datasets (reference),satimage,True,0.7444375962645853
+all datasets (reference),semeion,True,0.6255228494623656
+all datasets (reference),sick,True,0.6132786139753434
+all datasets (reference),spambase,True,0.8407721484475655
+all datasets (reference),splice,True,0.7038259532199465
+all datasets (reference),texture,True,0.4944727272727272
+all datasets (reference),wdbc,True,0.9163485824507772
+all datasets (reference),wilt,True,0.633345377765259
+without texture and GesturePhaseSegmentationProcessed,GesturePhaseSegmentationProcessed,False,0.3425175478450108
+without texture and GesturePhaseSegmentationProcessed,analcatdata_authorship,True,0.912038136267604
+without texture and GesturePhaseSegmentationProcessed,banknote-authentication,True,0.8357846802799348
+without texture and GesturePhaseSegmentationProcessed,blood-transfusion-service-center,True,0.5465254803675856
+without texture and GesturePhaseSegmentationProcessed,breast-w,True,0.9226657167883876
+without texture and GesturePhaseSegmentationProcessed,cylinder-bands,True,0.6631079053407244
+without texture and GesturePhaseSegmentationProcessed,diabetes,True,0.6788972746331237
+without texture and GesturePhaseSegmentationProcessed,dresses-sales,True,0.499671592775041
+without texture and GesturePhaseSegmentationProcessed,kc1,True,0.5726533343281526
+without texture and GesturePhaseSegmentationProcessed,pc1,True,0.5532685380610666
+without texture and GesturePhaseSegmentationProcessed,pc4,True,0.6555637400793651
+without texture and GesturePhaseSegmentationProcessed,qsar-biodeg,True,0.7467847436336644
+without texture and GesturePhaseSegmentationProcessed,satimage,True,0.7444375962645853
+without texture and GesturePhaseSegmentationProcessed,semeion,True,0.6255228494623656
+without texture and GesturePhaseSegmentationProcessed,sick,True,0.6132786139753434
+without texture and GesturePhaseSegmentationProcessed,spambase,True,0.8407721484475655
+without texture and GesturePhaseSegmentationProcessed,splice,True,0.7038259532199465
+without texture and GesturePhaseSegmentationProcessed,texture,False,0.4944727272727272
+without texture and GesturePhaseSegmentationProcessed,wdbc,True,0.9163485824507772
+without texture and GesturePhaseSegmentationProcessed,wilt,True,0.633345377765259
+clean BA >= 0.60 for all 6 main classifiers,GesturePhaseSegmentationProcessed,False,0.3425175478450108
+clean BA >= 0.60 for all 6 main classifiers,analcatdata_authorship,True,0.912038136267604
+clean BA >= 0.60 for all 6 main classifiers,banknote-authentication,True,0.8357846802799348
+clean BA >= 0.60 for all 6 main classifiers,blood-transfusion-service-center,False,0.5465254803675856
+clean BA >= 0.60 for all 6 main classifiers,breast-w,True,0.9226657167883876
+clean BA >= 0.60 for all 6 main classifiers,cylinder-bands,True,0.6631079053407244
+clean BA >= 0.60 for all 6 main classifiers,diabetes,True,0.6788972746331237
+clean BA >= 0.60 for all 6 main classifiers,dresses-sales,False,0.499671592775041
+clean BA >= 0.60 for all 6 main classifiers,kc1,False,0.5726533343281526
+clean BA >= 0.60 for all 6 main classifiers,pc1,False,0.5532685380610666
+clean BA >= 0.60 for all 6 main classifiers,pc4,True,0.6555637400793651
+clean BA >= 0.60 for all 6 main classifiers,qsar-biodeg,True,0.7467847436336644
+clean BA >= 0.60 for all 6 main classifiers,satimage,True,0.7444375962645853
+clean BA >= 0.60 for all 6 main classifiers,semeion,True,0.6255228494623656
+clean BA >= 0.60 for all 6 main classifiers,sick,True,0.6132786139753434
+clean BA >= 0.60 for all 6 main classifiers,spambase,True,0.8407721484475655
+clean BA >= 0.60 for all 6 main classifiers,splice,True,0.7038259532199465
+clean BA >= 0.60 for all 6 main classifiers,texture,False,0.4944727272727272
+clean BA >= 0.60 for all 6 main classifiers,wdbc,True,0.9163485824507772
+clean BA >= 0.60 for all 6 main classifiers,wilt,True,0.633345377765259

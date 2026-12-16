@@ -1,0 +1,37 @@
+subset,noise_type,classifier,avg_rank_ELA_40,mean_ELA_40,n
+all datasets (reference),symmetric,Random Forest,2.6,0.4282836275920959,20
+all datasets (reference),symmetric,Logistic Regression,3.05,0.5206082283241498,20
+all datasets (reference),symmetric,AdaBoost,3.1,0.5308999273287629,20
+all datasets (reference),symmetric,KNN (k=5),3.8,0.5291922976889343,20
+all datasets (reference),symmetric,Naive Bayes,3.8,0.58667024895845,20
+all datasets (reference),symmetric,Decision Tree,4.65,0.6274221964170696,20
+all datasets (reference),class_dependent,Random Forest,2.2,0.4499455006519951,20
+all datasets (reference),class_dependent,Logistic Regression,2.95,0.5484952750534074,20
+all datasets (reference),class_dependent,AdaBoost,3.35,0.5994749978951976,20
+all datasets (reference),class_dependent,KNN (k=5),3.7,0.5370061225682716,20
+all datasets (reference),class_dependent,Naive Bayes,4.05,0.6286238053244896,20
+all datasets (reference),class_dependent,Decision Tree,4.75,0.6053054857945515,20
+without texture and GesturePhaseSegmentationProcessed,symmetric,Random Forest,2.7222222222222223,0.4279624876523535,18
+without texture and GesturePhaseSegmentationProcessed,symmetric,AdaBoost,2.9444444444444446,0.4635156971035445,18
+without texture and GesturePhaseSegmentationProcessed,symmetric,Logistic Regression,3.0555555555555554,0.47705134698416973,18
+without texture and GesturePhaseSegmentationProcessed,symmetric,Naive Bayes,3.6666666666666665,0.5148250977906534,18
+without texture and GesturePhaseSegmentationProcessed,symmetric,KNN (k=5),3.9444444444444446,0.519507570482978,18
+without texture and GesturePhaseSegmentationProcessed,symmetric,Decision Tree,4.666666666666667,0.5896889247809516,18
+without texture and GesturePhaseSegmentationProcessed,class_dependent,Random Forest,2.3333333333333335,0.43515494669606036,18
+without texture and GesturePhaseSegmentationProcessed,class_dependent,Logistic Regression,2.888888888888889,0.4838156324851085,18
+without texture and GesturePhaseSegmentationProcessed,class_dependent,AdaBoost,3.1666666666666665,0.49576770697177264,18
+without texture and GesturePhaseSegmentationProcessed,class_dependent,KNN (k=5),3.8333333333333335,0.5161555936840017,18
+without texture and GesturePhaseSegmentationProcessed,class_dependent,Naive Bayes,3.888888888888889,0.5465429194539267,18
+without texture and GesturePhaseSegmentationProcessed,class_dependent,Decision Tree,4.888888888888889,0.5664980175310041,18
+clean BA >= 0.60 for all 6 main classifiers,symmetric,Random Forest,2.7142857142857144,0.33742341574857015,14
+clean BA >= 0.60 for all 6 main classifiers,symmetric,AdaBoost,2.7142857142857144,0.3714105537717161,14
+clean BA >= 0.60 for all 6 main classifiers,symmetric,Logistic Regression,2.9285714285714284,0.3922795464631696,14
+clean BA >= 0.60 for all 6 main classifiers,symmetric,Naive Bayes,3.5714285714285716,0.43732404612145936,14
+clean BA >= 0.60 for all 6 main classifiers,symmetric,KNN (k=5),4.071428571428571,0.4410627999050097,14
+clean BA >= 0.60 for all 6 main classifiers,symmetric,Decision Tree,5.0,0.5389720975827893,14
+clean BA >= 0.60 for all 6 main classifiers,class_dependent,Random Forest,2.0,0.34874255088181355,14
+clean BA >= 0.60 for all 6 main classifiers,class_dependent,Logistic Regression,2.9285714285714284,0.4228574415625797,14
+clean BA >= 0.60 for all 6 main classifiers,class_dependent,AdaBoost,3.357142857142857,0.4395573372433076,14
+clean BA >= 0.60 for all 6 main classifiers,class_dependent,KNN (k=5),3.7857142857142856,0.44458096541854175,14
+clean BA >= 0.60 for all 6 main classifiers,class_dependent,Naive Bayes,3.857142857142857,0.4862383170084395,14
+clean BA >= 0.60 for all 6 main classifiers,class_dependent,Decision Tree,5.071428571428571,0.5118031813697836,14

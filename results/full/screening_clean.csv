@@ -1,0 +1,277 @@
+openml_id,dataset,classifier,balanced_accuracy
+3,kr-vs-kp,AdaBoost,0.9472696864344234
+3,kr-vs-kp,Decision Tree,0.9953415628714597
+3,kr-vs-kp,KNN (k=5),0.934394211221367
+3,kr-vs-kp,Logistic Regression,0.9660381394334703
+3,kr-vs-kp,Naive Bayes,0.6047930946207873
+3,kr-vs-kp,Random Forest,0.9907555124402434
+11,balance-scale,AdaBoost,0.6849364791288567
+11,balance-scale,Decision Tree,0.5598427102238355
+11,balance-scale,KNN (k=5),0.5971970155273241
+11,balance-scale,Logistic Regression,0.6354506957047792
+11,balance-scale,Naive Bayes,0.6539221617261545
+11,balance-scale,Random Forest,0.6052631578947368
+12,mfeat-factors,AdaBoost,0.8435
+12,mfeat-factors,Decision Tree,0.8934999999999998
+12,mfeat-factors,KNN (k=5),0.9674999999999999
+12,mfeat-factors,Logistic Regression,0.977
+12,mfeat-factors,Naive Bayes,0.923
+12,mfeat-factors,Random Forest,0.9694999999999998
+15,breast-w,AdaBoost,0.9413197051395809
+15,breast-w,Decision Tree,0.9282034218369623
+15,breast-w,KNN (k=5),0.9672060212044684
+15,breast-w,Logistic Regression,0.9600991399904444
+15,breast-w,Naive Bayes,0.9603822549086525
+15,breast-w,Random Forest,0.9640901929333607
+23,cmc,AdaBoost,0.5174862501959444
+23,cmc,Decision Tree,0.4440052649923888
+23,cmc,KNN (k=5),0.4657254408451183
+23,cmc,Logistic Regression,0.4767691029008724
+23,cmc,Naive Bayes,0.4757522207323208
+23,cmc,Random Forest,0.48255543319085686
+28,optdigits,AdaBoost,0.7875378372564031
+28,optdigits,Decision Tree,0.9016165195560966
+28,optdigits,KNN (k=5),0.9772187197802464
+28,optdigits,Logistic Regression,0.9708446315313379
+28,optdigits,Naive Bayes,0.7114104630139187
+28,optdigits,Random Forest,0.9804276219484903
+29,credit-approval,AdaBoost,0.8504915448324673
+29,credit-approval,Decision Tree,0.814359109397936
+29,credit-approval,KNN (k=5),0.8377560741187615
+29,credit-approval,Logistic Regression,0.8706147098191129
+29,credit-approval,Naive Bayes,0.6901245981884185
+29,credit-approval,Random Forest,0.8716752791309557
+31,credit-g,AdaBoost,0.6526190476190477
+31,credit-g,Decision Tree,0.6173809523809524
+31,credit-g,KNN (k=5),0.6230952380952381
+31,credit-g,Logistic Regression,0.6642857142857143
+31,credit-g,Naive Bayes,0.6783333333333333
+31,credit-g,Random Forest,0.6554761904761904
+37,diabetes,AdaBoost,0.7113081761006289
+37,diabetes,Decision Tree,0.6551439552760308
+37,diabetes,KNN (k=5),0.6911991614255765
+37,diabetes,Logistic Regression,0.728456324248777
+37,diabetes,Naive Bayes,0.7201928721174004
+37,diabetes,Random Forest,0.6981355695317959
+38,sick,AdaBoost,0.8869781128096651
+38,sick,Decision Tree,0.9489238390135283
+38,sick,KNN (k=5),0.7876553702908035
+38,sick,Logistic Regression,0.8005693028656127
+38,sick,Naive Bayes,0.605182388965045
+38,sick,Random Forest,0.893719141364184
+44,spambase,AdaBoost,0.9196989802267165
+44,spambase,Decision Tree,0.91046440093897
+44,spambase,KNN (k=5),0.9008629195553374
+44,spambase,Logistic Regression,0.9169498790662155
+44,spambase,Naive Bayes,0.8393490335915053
+44,spambase,Random Forest,0.9475349906768675
+46,splice,AdaBoost,0.9408120488269768
+46,splice,Decision Tree,0.9153017476635746
+46,splice,KNN (k=5),0.7990539839482438
+46,splice,Logistic Regression,0.9391410615331
+46,splice,Naive Bayes,0.7051852484409797
+46,splice,Random Forest,0.9625899931213597
+50,tic-tac-toe,AdaBoost,0.7563241196614331
+50,tic-tac-toe,Decision Tree,0.9492143094053542
+50,tic-tac-toe,KNN (k=5),0.5783129805517866
+50,tic-tac-toe,Logistic Regression,0.9759611035730439
+50,tic-tac-toe,Naive Bayes,0.6247385927505331
+50,tic-tac-toe,Random Forest,0.9849841700587969
+54,vehicle,AdaBoost,0.6200574619179271
+54,vehicle,Decision Tree,0.7209258570886478
+54,vehicle,KNN (k=5),0.7111672339288618
+54,vehicle,Logistic Regression,0.7921688195525405
+54,vehicle,Naive Bayes,0.4593394783511062
+54,vehicle,Random Forest,0.7464157354273634
+182,satimage,AdaBoost,0.7410167734535233
+182,satimage,Decision Tree,0.8273677766348339
+182,satimage,KNN (k=5),0.8871154366216116
+182,satimage,Logistic Regression,0.8088063015108862
+182,satimage,Naive Bayes,0.7850811608407422
+182,satimage,Random Forest,0.8868224217975493
+188,eucalyptus,AdaBoost,0.5267910384189454
+188,eucalyptus,Decision Tree,0.615713795248679
+188,eucalyptus,KNN (k=5),0.5493740884438558
+188,eucalyptus,Logistic Regression,0.6224303345233577
+188,eucalyptus,Naive Bayes,0.38048155978388537
+188,eucalyptus,Random Forest,0.6148562548562548
+307,vowel,AdaBoost,0.3565656565656566
+307,vowel,Decision Tree,0.8171717171717171
+307,vowel,KNN (k=5),0.904040404040404
+307,vowel,Logistic Regression,0.7434343434343434
+307,vowel,Naive Bayes,0.36363636363636365
+307,vowel,Random Forest,0.9747474747474747
+458,analcatdata_authorship,AdaBoost,0.9271731655232716
+458,analcatdata_authorship,Decision Tree,0.8930748665349549
+458,analcatdata_authorship,KNN (k=5),0.9966781006187786
+458,analcatdata_authorship,Logistic Regression,0.9991525423728813
+458,analcatdata_authorship,Naive Bayes,0.9745305245878526
+458,analcatdata_authorship,Random Forest,0.9862107034326314
+469,analcatdata_dmft,AdaBoost,0.21755584439455405
+469,analcatdata_dmft,Decision Tree,0.19360991855615511
+469,analcatdata_dmft,KNN (k=5),0.20269722233163093
+469,analcatdata_dmft,Logistic Regression,0.2114099522540383
+469,analcatdata_dmft,Naive Bayes,0.2047435569209763
+469,analcatdata_dmft,Random Forest,0.2010493892805721
+1049,pc4,AdaBoost,0.6711755952380953
+1049,pc4,Decision Tree,0.7167609126984127
+1049,pc4,KNN (k=5),0.6482093253968253
+1049,pc4,Logistic Regression,0.6876029265873016
+1049,pc4,Naive Bayes,0.6835503472222222
+1049,pc4,Random Forest,0.6469432043650793
+1050,pc3,AdaBoost,0.540096911540417
+1050,pc3,Decision Tree,0.6156183274021352
+1050,pc3,KNN (k=5),0.5578914590747331
+1050,pc3,Logistic Regression,0.5581364387391968
+1050,pc3,Naive Bayes,0.6501966827656329
+1050,pc3,Random Forest,0.5741160396542959
+1063,kc2,AdaBoost,0.6914384811975174
+1063,kc2,Decision Tree,0.6451129192093047
+1063,kc2,KNN (k=5),0.682845668387837
+1063,kc2,Logistic Regression,0.6700881447869399
+1063,kc2,Naive Bayes,0.6958822302195796
+1063,kc2,Random Forest,0.7026000104313358
+1067,kc1,AdaBoost,0.5828704331579414
+1067,kc1,Decision Tree,0.6274868213962728
+1067,kc1,KNN (k=5),0.5904474364586724
+1067,kc1,Logistic Regression,0.5954033738898247
+1067,kc1,Naive Bayes,0.6450029811563189
+1067,kc1,Random Forest,0.6283219875519942
+1068,pc1,AdaBoost,0.5472430350358801
+1068,pc1,Decision Tree,0.6353869424511045
+1068,pc1,KNN (k=5),0.6021783101167862
+1068,pc1,Logistic Regression,0.5548782303831903
+1068,pc1,Naive Bayes,0.6152728530556728
+1068,pc1,Random Forest,0.6380787134749777
+1462,banknote-authentication,AdaBoost,0.9962251941328732
+1462,banknote-authentication,Decision Tree,0.9839171417776198
+1462,banknote-authentication,KNN (k=5),0.9980306157550739
+1462,banknote-authentication,Logistic Regression,0.9832548765839382
+1462,banknote-authentication,Naive Bayes,0.8389383737389118
+1462,banknote-authentication,Random Forest,0.9914667535118735
+1464,blood-transfusion-service-center,AdaBoost,0.6382539682539683
+1464,blood-transfusion-service-center,Decision Tree,0.5924561403508772
+1464,blood-transfusion-service-center,KNN (k=5),0.626453634085213
+1464,blood-transfusion-service-center,Logistic Regression,0.5439891395154552
+1464,blood-transfusion-service-center,Naive Bayes,0.5633918128654971
+1464,blood-transfusion-service-center,Random Forest,0.6164703425229741
+1475,first-order-theorem-proving,AdaBoost,0.2414229041933787
+1475,first-order-theorem-proving,Decision Tree,0.444281584121867
+1475,first-order-theorem-proving,KNN (k=5),0.4451871517198832
+1475,first-order-theorem-proving,Logistic Regression,0.3112942201240162
+1475,first-order-theorem-proving,Naive Bayes,0.23831765128207222
+1475,first-order-theorem-proving,Random Forest,0.5064023601337593
+1480,ilpd,AdaBoost,0.5798870040896972
+1480,ilpd,Decision Tree,0.6329816592573503
+1480,ilpd,KNN (k=5),0.5907406555174096
+1480,ilpd,Logistic Regression,0.5720344326120371
+1480,ilpd,Naive Bayes,0.6760179756458992
+1480,ilpd,Random Forest,0.6153704197999025
+1485,madelon,AdaBoost,0.6180769230769231
+1485,madelon,Decision Tree,0.7496153846153846
+1485,madelon,KNN (k=5),0.5334615384615384
+1485,madelon,Logistic Regression,0.5503846153846154
+1485,madelon,Naive Bayes,0.5930769230769231
+1485,madelon,Random Forest,0.7107692307692307
+1487,ozone-level-8hr,AdaBoost,0.5997223517654897
+1487,ozone-level-8hr,Decision Tree,0.6392643237841439
+1487,ozone-level-8hr,KNN (k=5),0.5943140128803021
+1487,ozone-level-8hr,Logistic Regression,0.6459648845214302
+1487,ozone-level-8hr,Naive Bayes,0.7516254996668887
+1487,ozone-level-8hr,Random Forest,0.5822692926937598
+1489,phoneme,AdaBoost,0.7512975119404703
+1489,phoneme,Decision Tree,0.8402305156163499
+1489,phoneme,KNN (k=5),0.8421745003352277
+1489,phoneme,Logistic Regression,0.6673436740209321
+1489,phoneme,Naive Bayes,0.7506047771842564
+1489,phoneme,Random Forest,0.8883575124187384
+1494,qsar-biodeg,AdaBoost,0.8092974071447067
+1494,qsar-biodeg,Decision Tree,0.7836234875278851
+1494,qsar-biodeg,KNN (k=5),0.8429374729592582
+1494,qsar-biodeg,Logistic Regression,0.8572809559193691
+1494,qsar-biodeg,Naive Bayes,0.7508411178501866
+1494,qsar-biodeg,Random Forest,0.8390793079821857
+1497,wall-robot-navigation,AdaBoost,0.8736219488158886
+1497,wall-robot-navigation,Decision Tree,0.9946224646461564
+1497,wall-robot-navigation,KNN (k=5),0.8542220111360225
+1497,wall-robot-navigation,Logistic Regression,0.6452187321572055
+1497,wall-robot-navigation,Naive Bayes,0.6652796889274405
+1497,wall-robot-navigation,Random Forest,0.9881976706281153
+1501,semeion,AdaBoost,0.6272941104594331
+1501,semeion,Decision Tree,0.7557154203323558
+1501,semeion,KNN (k=5),0.9089882697947214
+1501,semeion,Logistic Regression,0.9219269305962854
+1501,semeion,Naive Bayes,0.7803335777126099
+1501,semeion,Random Forest,0.9357019794721408
+1510,wdbc,AdaBoost,0.9673888940880424
+1510,wdbc,Decision Tree,0.9209828739881146
+1510,wdbc,KNN (k=5),0.9557805489266347
+1510,wdbc,Logistic Regression,0.9746783023723739
+1510,wdbc,Naive Bayes,0.922768588273829
+1510,wdbc,Random Forest,0.9594653190460593
+4538,GesturePhaseSegmentationProcessed,AdaBoost,0.36206353984022377
+4538,GesturePhaseSegmentationProcessed,Decision Tree,0.465357905870175
+4538,GesturePhaseSegmentationProcessed,KNN (k=5),0.5292541632756826
+4538,GesturePhaseSegmentationProcessed,Logistic Regression,0.365929018196252
+4538,GesturePhaseSegmentationProcessed,Naive Bayes,0.3428613860510079
+4538,GesturePhaseSegmentationProcessed,Random Forest,0.5889566060618023
+6332,cylinder-bands,AdaBoost,0.7129270464614084
+6332,cylinder-bands,Decision Tree,0.7104243193303501
+6332,cylinder-bands,KNN (k=5),0.7328021549900933
+6332,cylinder-bands,Logistic Regression,0.7280155390814578
+6332,cylinder-bands,Naive Bayes,0.684081569046506
+6332,cylinder-bands,Random Forest,0.8052318617956766
+23381,dresses-sales,AdaBoost,0.5822660098522168
+23381,dresses-sales,Decision Tree,0.5514778325123153
+23381,dresses-sales,KNN (k=5),0.5580459770114943
+23381,dresses-sales,Logistic Regression,0.622824302134647
+23381,dresses-sales,Naive Bayes,0.5099343185550083
+23381,dresses-sales,Random Forest,0.5879310344827586
+40499,texture,AdaBoost,0.4827272727272727
+40499,texture,Decision Tree,0.9254545454545454
+40499,texture,KNN (k=5),0.9812727272727273
+40499,texture,Logistic Regression,0.9941818181818182
+40499,texture,Naive Bayes,0.7736363636363637
+40499,texture,Random Forest,0.9783636363636363
+40701,churn,AdaBoost,0.6329264209802312
+40701,churn,Decision Tree,0.827145731983786
+40701,churn,KNN (k=5),0.6040080280570456
+40701,churn,Logistic Regression,0.5830535743537844
+40701,churn,Naive Bayes,0.5843798787150624
+40701,churn,Random Forest,0.8386834085475765
+40966,MiceProtein,AdaBoost,0.3383068783068783
+40966,MiceProtein,Decision Tree,0.8346825396825397
+40966,MiceProtein,KNN (k=5),0.9766137566137566
+40966,MiceProtein,Logistic Regression,0.9900925925925925
+40966,MiceProtein,Naive Bayes,0.7869973544973545
+40966,MiceProtein,Random Forest,0.9925132275132276
+40975,car,AdaBoost,0.5047642548838722
+40975,car,Decision Tree,0.916382959146117
+40975,car,KNN (k=5),0.4102575056522425
+40975,car,Logistic Regression,0.7693854590385691
+40975,car,Naive Bayes,0.8628293357360344
+40975,car,Random Forest,0.8834307438972511
+40982,steel-plates-fault,AdaBoost,0.4882526103378897
+40982,steel-plates-fault,Decision Tree,0.7483201056567068
+40982,steel-plates-fault,KNN (k=5),0.751878631451692
+40982,steel-plates-fault,Logistic Regression,0.7110978239185721
+40982,steel-plates-fault,Naive Bayes,0.7182919860713364
+40982,steel-plates-fault,Random Forest,0.7760522324003839
+40983,wilt,AdaBoost,0.8047111539017404
+40983,wilt,Decision Tree,0.8980197531523514
+40983,wilt,KNN (k=5),0.7059470851951777
+40983,wilt,Logistic Regression,0.6298545507654086
+40983,wilt,Naive Bayes,0.7380227489350858
+40983,wilt,Random Forest,0.8679183059052973
+40984,segment,AdaBoost,0.6995670995670996
+40984,segment,Decision Tree,0.9103896103896103
+40984,segment,KNN (k=5),0.8922077922077921
+40984,segment,Logistic Regression,0.8714285714285713
+40984,segment,Naive Bayes,0.7129870129870131
+40984,segment,Random Forest,0.9376623376623376
+40994,climate-model-simulation-crashes,AdaBoost,0.7307668521954236
+40994,climate-model-simulation-crashes,Decision Tree,0.7006555349412492
+40994,climate-model-simulation-crashes,KNN (k=5),0.617979797979798
+40994,climate-model-simulation-crashes,Logistic Regression,0.7892620078334364
+40994,climate-model-simulation-crashes,Naive Bayes,0.7279694908266336
+40994,climate-model-simulation-crashes,Random Forest,0.5544444444444444

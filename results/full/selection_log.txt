@@ -1,0 +1,209 @@
+OpenML-CC18: 72 datasets, 72 tasks listed
+  pilot dataset 31 in CC18: True
+  pilot dataset 37 in CC18: True
+  pilot dataset 54 in CC18: True
+  pilot dataset 40984 in CC18: True
+  pilot dataset 1494 in CC18: True
+  pilot dataset 1464 in CC18: True
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+/opt/anaconda3/lib/python3.14/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: ['TBG']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+  screened kr-vs-kp                            best 0.995 (2 s)
+  screened balance-scale                       best 0.685 (0 s)
+  screened mfeat-factors                       best 0.977 (1 s)
+  screened breast-w                            best 0.967 (0 s)
+  screened cmc                                 best 0.517 (0 s)
+  screened optdigits                           best 0.980 (1 s)
+  screened credit-approval                     best 0.872 (0 s)
+  screened credit-g                            best 0.678 (0 s)
+  screened diabetes                            best 0.728 (0 s)
+  screened sick                                best 0.949 (0 s)
+  screened spambase                            best 0.948 (1 s)
+  screened splice                              best 0.963 (1 s)
+  screened tic-tac-toe                         best 0.985 (0 s)
+  screened vehicle                             best 0.792 (0 s)
+  screened satimage                            best 0.887 (1 s)
+  screened eucalyptus                          best 0.622 (0 s)
+  screened vowel                               best 0.975 (0 s)
+  screened analcatdata_authorship              best 0.999 (0 s)
+  screened analcatdata_dmft                    best 0.218 (0 s)
+  screened pc4                                 best 0.717 (0 s)
+  screened pc3                                 best 0.650 (0 s)
+  screened kc2                                 best 0.703 (0 s)
+  screened kc1                                 best 0.645 (0 s)
+  screened pc1                                 best 0.638 (0 s)
+  screened banknote-authentication             best 0.998 (0 s)
+  screened blood-transfusion-service-center    best 0.638 (0 s)
+  screened first-order-theorem-proving         best 0.506 (2 s)
+  screened ilpd                                best 0.676 (0 s)
+  screened madelon                             best 0.750 (4 s)
+  screened ozone-level-8hr                     best 0.752 (1 s)
+  screened phoneme                             best 0.888 (0 s)
+  screened qsar-biodeg                         best 0.857 (0 s)
+  screened wall-robot-navigation               best 0.995 (1 s)
+  screened semeion                             best 0.936 (0 s)
+  screened wdbc                                best 0.975 (0 s)
+  screened GesturePhaseSegmentationProcessed   best 0.589 (3 s)
+  screened cylinder-bands                      best 0.805 (0 s)
+  screened dresses-sales                       best 0.623 (0 s)
+  screened texture                             best 0.994 (1 s)
+  screened churn                               best 0.839 (1 s)
+  screened MiceProtein                         best 0.993 (1 s)
+  screened car                                 best 0.916 (0 s)
+  screened steel-plates-fault                  best 0.776 (0 s)
+  screened wilt                                best 0.898 (0 s)
+  screened segment                             best 0.938 (0 s)
+  screened climate-model-simulation-crashes    best 0.789 (0 s)
+Row limit 10000: 20 datasets selected
+reason
+                                                         20
+rule 1: rows > 10000                                     16
+rule 2: > 500 features after one-hot                      4
+rule 4: other view of the same source (lower id kept)     6
+rule 5: best clean balanced accuracy < 1/K + 0.1          1
+rule 6: not in random sample of 20 (seed 2026)           25
+dtype: int64
+                          dataset  openml_id  task_id  n_samples  n_features_raw  n_features_onehot  n_classes  imbalance_ratio  best_clean_bal_acc
+                         breast-w         15       15        699               9                9.0          2         0.526201            0.967206
+                         diabetes         37       37        768               8                8.0          2         0.536000            0.728456
+                             sick         38     3021       3772              29               53.0          2         0.065236            0.948924
+                         spambase         44       43       4601              57               57.0          2         0.650287            0.947535
+                           splice         46       45       3190              60              287.0          3         0.463444            0.962590
+                         satimage        182     2074       6430              36               36.0          6         0.408230            0.887115
+           analcatdata_authorship        458     3549        841              70               70.0          4         0.173502            0.999153
+                              pc4       1049     3902       1458              37               37.0          2         0.139063            0.716761
+                              kc1       1067     3917       2109              21               21.0          2         0.182838            0.645003
+                              pc1       1068     3918       1109              21               21.0          2         0.074612            0.638079
+          banknote-authentication       1462    10093       1372               4                4.0          2         0.800525            0.998031
+ blood-transfusion-service-center       1464    10101        748               4                4.0          2         0.312281            0.638254
+                      qsar-biodeg       1494     9957       1055              41               41.0          2         0.509299            0.857281
+                          semeion       1501     9964       1593             256              256.0         10         0.956790            0.935702
+                             wdbc       1510     9946        569              30               30.0          2         0.593838            0.974678
+GesturePhaseSegmentationProcessed       4538    14969       9873              32               32.0          5         0.338305            0.588957
+                   cylinder-bands       6332    14954        540              37              162.0          2         0.730769            0.805232
+                    dresses-sales      23381   125920        500              12              156.0          2         0.724138            0.622824
+                          texture      40499   125922       5500              40               40.0         11         1.000000            0.994182
+                             wilt      40983   146820       4839               5                5.0          2         0.057012            0.898020
+pilot 31 credit-g: selected=False rule 6: not in random sample of 20 (seed 2026)
+pilot 37 diabetes: selected=True 
+pilot 54 vehicle: selected=False rule 6: not in random sample of 20 (seed 2026)
+pilot 40984 segment: selected=False rule 6: not in random sample of 20 (seed 2026)
+pilot 1494 qsar-biodeg: selected=True 
+pilot 1464 blood-transfusion-service-center: selected=True 

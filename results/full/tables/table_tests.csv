@@ -1,0 +1,45 @@
+Family,Noise,Metric,Comparison,N,Statistic,p,p (adj.),Median diff.,Rank-biserial r
+Main: Friedman,symmetric,ELA_40,KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost,20,15.285714285714278,0.009208803311087269,0.009208803311087269,,
+Main (secondary metric): Friedman,symmetric,AUC,KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost,20,19.2285714285714,0.0017424990968256165,0.0017424990968256165,,
+Main (secondary metric): Friedman,symmetric,RLA_40,KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost,20,33.82857142857142,2.5756131251063323e-06,2.5756131251063323e-06,,
+Main: Friedman,class_dependent,ELA_40,KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost,20,22.399999999999977,0.00043941190992205135,0.00043941190992205135,,
+Main (secondary metric): Friedman,class_dependent,AUC,KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost,20,24.08571428571429,0.0002090311795899354,0.0002090311795899354,,
+Main (secondary metric): Friedman,class_dependent,RLA_40,KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost,20,29.599999999999966,1.7677894092139867e-05,1.7677894092139867e-05,,
+H1,symmetric,ELA_40,Random Forest - Decision Tree,20,8.0,4.76837158203125e-05,4.76837158203125e-05,-0.11195144938397539,-0.9238095238095239
+H1,class_dependent,ELA_40,Random Forest - Decision Tree,20,2.0,5.7220458984375e-06,1.1444091796875e-05,-0.13245266564424435,-0.9809523809523809
+H1 (secondary metric),symmetric,AUC,Random Forest - Decision Tree,20,4.0,1.33514404296875e-05,1.33514404296875e-05,0.09952258186426838,0.9619047619047619
+H1 (secondary metric),class_dependent,AUC,Random Forest - Decision Tree,20,0.0,1.9073486328125e-06,3.814697265625e-06,0.095338290822994,1.0
+H1 (secondary metric),symmetric,RLA_40,Random Forest - Decision Tree,20,20.0,0.0007076263427734375,0.000965118408203125,-0.08539192764010209,-0.8095238095238095
+H1 (secondary metric),class_dependent,RLA_40,Random Forest - Decision Tree,20,18.0,0.0004825592041015625,0.000965118408203125,-0.06717514550689614,-0.8285714285714286
+H2,symmetric,ELA_40,AdaBoost-d3 - Bagging-d3,20,93.0,0.6742229461669922,1.0,0.0025810848757469723,-0.11428571428571428
+H2,class_dependent,ELA_40,AdaBoost-d3 - Bagging-d3,20,87.0,0.5216732025146484,1.0,-0.021645710777211724,-0.17142857142857143
+H2,symmetric,AUC,AdaBoost-d3 - Bagging-d3,20,78.0,0.3299827575683594,0.6599655151367188,0.00935901614710466,0.2571428571428571
+H2,class_dependent,AUC,AdaBoost-d3 - Bagging-d3,20,96.0,0.7561664581298828,0.7561664581298828,0.007491179329042863,0.08571428571428572
+H2 (secondary),symmetric,ELA_40,AdaBoost (stumps) - Random Forest,20,76.0,0.2942523956298828,0.3072929382324219,-0.00410177704228451,0.2761904761904762
+H2 (secondary),class_dependent,ELA_40,AdaBoost (stumps) - Random Forest,20,66.0,0.15364646911621094,0.3072929382324219,0.01677977231573191,0.37142857142857144
+H3 (all datasets),class_dependent - symmetric,ELA_40,KNN (k=5) [all datasets],20,96.0,0.7561664581298828,1.0,-0.009215158520353789,-0.08571428571428572
+H3 (all datasets),class_dependent - symmetric,ELA_40,Naive Bayes [all datasets],20,100.0,0.8694877624511719,1.0,-0.013760235580697604,0.047619047619047616
+H3 (all datasets),class_dependent - symmetric,ELA_40,Decision Tree [all datasets],20,25.0,0.001689910888671875,0.01013946533203125,-0.020956952893732145,-0.7619047619047619
+H3 (all datasets),class_dependent - symmetric,ELA_40,Random Forest [all datasets],20,85.0,0.47490501403808594,1.0,0.0036966164381559974,0.19047619047619047
+H3 (all datasets),class_dependent - symmetric,ELA_40,Logistic Regression [all datasets],20,87.0,0.5216732025146484,1.0,0.035541715422633055,0.17142857142857143
+H3 (all datasets),class_dependent - symmetric,ELA_40,AdaBoost [all datasets],20,74.0,0.26109886169433594,1.0,0.03362725883988954,0.29523809523809524
+H3 (binary datasets),class_dependent - symmetric,ELA_40,KNN (k=5) [binary datasets],14,6.0,0.001708984375,0.01025390625,-0.03082180198332235,-0.8857142857142857
+H3 (binary datasets),class_dependent - symmetric,ELA_40,Naive Bayes [binary datasets],14,26.0,0.10400390625,0.416015625,-0.03420241780622227,-0.5047619047619047
+H3 (binary datasets),class_dependent - symmetric,ELA_40,Decision Tree [binary datasets],14,17.0,0.0245361328125,0.1226806640625,-0.020956952893732145,-0.6761904761904762
+H3 (binary datasets),class_dependent - symmetric,ELA_40,Random Forest [binary datasets],14,27.0,0.118896484375,0.416015625,-0.024689318952983957,-0.4857142857142857
+H3 (binary datasets),class_dependent - symmetric,ELA_40,Logistic Regression [binary datasets],14,46.0,0.71484375,0.92626953125,-0.014137067923596425,-0.12380952380952381
+H3 (binary datasets),class_dependent - symmetric,ELA_40,AdaBoost [binary datasets],14,40.0,0.463134765625,0.92626953125,-0.004051399813058132,-0.23809523809523808
+H3 (multi-class datasets),class_dependent - symmetric,ELA_40,KNN (k=5) [multi-class datasets],6,0.0,0.03125,0.1875,0.123097607925956,1.0
+H3 (multi-class datasets),class_dependent - symmetric,ELA_40,Naive Bayes [multi-class datasets],6,2.0,0.09375,0.1875,0.20931108699402817,0.8095238095238095
+H3 (multi-class datasets),class_dependent - symmetric,ELA_40,Decision Tree [multi-class datasets],6,0.0,0.03125,0.1875,-0.020155377674148683,-1.0
+H3 (multi-class datasets),class_dependent - symmetric,ELA_40,Random Forest [multi-class datasets],6,0.0,0.03125,0.1875,0.1771142531289574,1.0
+H3 (multi-class datasets),class_dependent - symmetric,ELA_40,Logistic Regression [multi-class datasets],6,1.0,0.0625,0.1875,0.15513241650126997,0.9047619047619048
+H3 (multi-class datasets),class_dependent - symmetric,ELA_40,AdaBoost [multi-class datasets],6,0.0,0.03125,0.1875,0.31508650173044905,1.0
+RQ3 Decision Tree leaf size: Friedman,symmetric,ELA_40,Decision Tree vs Decision Tree (leaf=10) vs Decision Tree (leaf=50),20,15.700000000000017,0.00038975196825275134,0.00038975196825275134,,
+RQ3 Decision Tree leaf size: Friedman,symmetric,AUC,Decision Tree vs Decision Tree (leaf=10) vs Decision Tree (leaf=50),20,18.900000000000034,7.868956527179329e-05,7.868956527179329e-05,,
+RQ3 Decision Tree leaf size: Friedman,class_dependent,ELA_40,Decision Tree vs Decision Tree (leaf=10) vs Decision Tree (leaf=50),20,9.700000000000017,0.007828377549225702,0.007828377549225702,,
+RQ3 Decision Tree leaf size: Friedman,class_dependent,AUC,Decision Tree vs Decision Tree (leaf=10) vs Decision Tree (leaf=50),20,16.900000000000034,0.00021390041536765755,0.00021390041536765755,,
+RQ3 KNN k: Friedman,symmetric,ELA_40,KNN (k=1) vs KNN (k=5) vs KNN (k=15),20,6.400000000000006,0.04076220397836611,0.04076220397836611,,
+RQ3 KNN k: Friedman,symmetric,AUC,KNN (k=1) vs KNN (k=5) vs KNN (k=15),20,11.700000000000017,0.0028798991580882183,0.0028798991580882183,,
+RQ3 KNN k: Friedman,class_dependent,ELA_40,KNN (k=1) vs KNN (k=5) vs KNN (k=15),20,10.0,0.006737946999085468,0.006737946999085468,,
+RQ3 KNN k: Friedman,class_dependent,AUC,KNN (k=1) vs KNN (k=5) vs KNN (k=15),20,12.400000000000006,0.0020294306362957297,0.0020294306362957297,,

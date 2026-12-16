@@ -1,0 +1,121 @@
+classifier,dataset,diff,binary
+KNN (k=5),GesturePhaseSegmentationProcessed,0.028280907528979826,False
+KNN (k=5),analcatdata_authorship,0.10385905053978,False
+KNN (k=5),banknote-authentication,-0.003319646717584168,True
+KNN (k=5),blood-transfusion-service-center,-0.05609320175585819,True
+KNN (k=5),breast-w,-0.035434461797634875,True
+KNN (k=5),cylinder-bands,0.023141210291146908,True
+KNN (k=5),diabetes,-0.026209142169009825,True
+KNN (k=5),dresses-sales,-0.00032917377382779556,True
+KNN (k=5),kc1,-0.01511067032312341,True
+KNN (k=5),pc1,-0.038056853718214545,True
+KNN (k=5),pc4,-0.12060502020728014,True
+KNN (k=5),qsar-biodeg,-0.036103418033004764,True
+KNN (k=5),satimage,0.142336165312132,False
+KNN (k=5),semeion,0.15012275016144977,False
+KNN (k=5),sick,-0.07789180353752134,True
+KNN (k=5),spambase,-0.002855925482080579,True
+KNN (k=5),splice,0.033898319411595934,False
+KNN (k=5),texture,0.1883311724393405,False
+KNN (k=5),wdbc,-0.01540981006693981,True
+KNN (k=5),wilt,-0.08627395051559911,True
+Naive Bayes,GesturePhaseSegmentationProcessed,0.03815362237882125,False
+Naive Bayes,analcatdata_authorship,0.3786706026613329,False
+Naive Bayes,banknote-authentication,0.09038431266391334,True
+Naive Bayes,blood-transfusion-service-center,-0.03676519969017833,True
+Naive Bayes,breast-w,-0.013925816852729603,True
+Naive Bayes,cylinder-bands,0.019400765671447884,True
+Naive Bayes,diabetes,-0.05142322082871781,True
+Naive Bayes,dresses-sales,0.048340453499835734,True
+Naive Bayes,kc1,-0.04954517108640266,True
+Naive Bayes,pc1,-0.07590908520205841,True
+Naive Bayes,pc4,-0.08157210599315934,True
+Naive Bayes,qsar-biodeg,-0.03163963592226621,True
+Naive Bayes,satimage,0.18862545898500593,False
+Naive Bayes,semeion,0.3969173082002074,False
+Naive Bayes,sick,-0.00481735220811641,True
+Naive Bayes,spambase,-0.05632331287984671,True
+Naive Bayes,splice,-0.08975959591510285,False
+Naive Bayes,texture,0.2299967150030504,False
+Naive Bayes,wdbc,-0.013594654308665605,True
+Naive Bayes,wilt,-0.04614296085558167,True
+Decision Tree,GesturePhaseSegmentationProcessed,-0.011061403963889216,False
+Decision Tree,analcatdata_authorship,-0.0025168676413616087,False
+Decision Tree,banknote-authentication,-0.030093101576662895,True
+Decision Tree,blood-transfusion-service-center,0.04355299114058453,True
+Decision Tree,breast-w,0.005664402222953668,True
+Decision Tree,cylinder-bands,-0.006408055654999023,True
+Decision Tree,diabetes,-0.0010758598541229514,True
+Decision Tree,dresses-sales,0.0075045122067064485,True
+Decision Tree,kc1,-0.01601455672364016,True
+Decision Tree,pc1,-0.07211445014062456,True
+Decision Tree,pc4,-0.029450228274879975,True
+Decision Tree,qsar-biodeg,-0.03327663248023449,True
+Decision Tree,satimage,-0.02647427736087593,False
+Decision Tree,semeion,-0.031140087040571918,False
+Decision Tree,sick,-0.0630322501274031,True
+Decision Tree,spambase,-0.01724987398301786,True
+Decision Tree,splice,-0.036516178759748774,False
+Decision Tree,texture,-0.013836477987421436,False
+Decision Tree,wdbc,-0.02466403180444643,True
+Decision Tree,wilt,-0.08413178464670923,True
+Random Forest,GesturePhaseSegmentationProcessed,0.0937813823261493,False
+Random Forest,analcatdata_authorship,0.1829053546796644,False
+Random Forest,banknote-authentication,0.0030443617211778906,True
+Random Forest,blood-transfusion-service-center,0.03250987053141208,True
+Random Forest,breast-w,-0.03411036209132828,True
+Random Forest,cylinder-bands,0.0011427184248313793,True
+Random Forest,diabetes,-0.015268275814639631,True
+Random Forest,dresses-sales,0.02462137478885751,True
+Random Forest,kc1,-0.036139505381254544,True
+Random Forest,pc1,-0.0499953690176993,True
+Random Forest,pc4,-0.17976432648956803,True
+Random Forest,qsar-biodeg,-0.03542685118182343,True
+Random Forest,satimage,0.1713231515782504,False
+Random Forest,semeion,0.19940220974209752,False
+Random Forest,sick,-0.1367168463309345,True
+Random Forest,spambase,0.044875994548699394,True
+Random Forest,splice,0.10735883262760207,False
+Random Forest,texture,0.2099918160851127,False
+Random Forest,wdbc,0.004348871155134104,True
+Random Forest,wilt,-0.1546469407037551,True
+Logistic Regression,GesturePhaseSegmentationProcessed,0.18229993144159762,False
+Logistic Regression,analcatdata_authorship,0.15674734482887412,False
+Logistic Regression,banknote-authentication,0.308933465787003,True
+Logistic Regression,blood-transfusion-service-center,-0.0556030272504513,True
+Logistic Regression,breast-w,0.060114565147579097,True
+Logistic Regression,cylinder-bands,-0.025646529205497592,True
+Logistic Regression,diabetes,0.06986678931004042,True
+Logistic Regression,dresses-sales,-0.002627606641695257,True
+Logistic Regression,kc1,-0.15959150814874246,True
+Logistic Regression,pc1,-0.08851125033395557,True
+Logistic Regression,pc4,-0.18375036994991545,True
+Logistic Regression,qsar-biodeg,0.010968865697687014,True
+Logistic Regression,satimage,0.13133995385659886,False
+Logistic Regression,semeion,-0.06736439131469674,False
+Logistic Regression,sick,-0.2687093820195277,True
+Logistic Regression,spambase,0.2121848677207269,True
+Logistic Regression,splice,0.15351748817366578,False
+Logistic Regression,texture,0.2536838641266592,False
+Logistic Regression,wdbc,0.06602645070104499,True
+Logistic Regression,wilt,-0.1961385873418403,True
+AdaBoost,GesturePhaseSegmentationProcessed,0.06343177289752755,False
+AdaBoost,analcatdata_authorship,0.310777635480368,False
+AdaBoost,banknote-authentication,0.1855318159026155,True
+AdaBoost,blood-transfusion-service-center,-0.040318711098796256,True
+AdaBoost,breast-w,0.04967308837511669,True
+AdaBoost,cylinder-bands,0.002069375046151678,True
+AdaBoost,diabetes,0.02657348264315551,True
+AdaBoost,dresses-sales,-0.00022468123350005698,True
+AdaBoost,kc1,-0.26137551957873273,True
+AdaBoost,pc1,-0.0715998790631438,True
+AdaBoost,pc4,-0.23580150276679762,True
+AdaBoost,qsar-biodeg,-0.007878118392616207,True
+AdaBoost,satimage,0.20694731171415998,False
+AdaBoost,semeion,0.31939536798053003,False
+AdaBoost,sick,-0.131558624930538,True
+AdaBoost,spambase,0.16597629703345493,True
+AdaBoost,splice,0.3374518337842181,False
+AdaBoost,texture,0.7275334608030593,False
+AdaBoost,wdbc,0.04068103503662357,True
+AdaBoost,wilt,-0.31578402830416136,True

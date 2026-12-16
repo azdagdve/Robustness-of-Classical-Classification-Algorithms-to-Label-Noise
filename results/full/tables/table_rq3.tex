@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\small
+\caption{RQ3: robustness of the Decision Tree for min\_samples\_leaf 1/10/50 and of KNN for k = 1/5/15 (mean and median over datasets).}
+\label{tab:table_rq3}
+\begin{tabular}{llllrr}
+\toprule
+Setting & Noise & Metric & Classifier & Mean & Median \\
+\midrule
+Decision Tree leaf size & symmetric & ELA\_40 & Decision Tree & 0.627 & 0.585 \\
+Decision Tree leaf size & symmetric & ELA\_40 & Decision Tree (leaf=10) & 0.582 & 0.516 \\
+Decision Tree leaf size & symmetric & ELA\_40 & Decision Tree (leaf=50) & 0.529 & 0.475 \\
+Decision Tree leaf size & symmetric & AUC & Decision Tree & 0.657 & 0.661 \\
+Decision Tree leaf size & symmetric & AUC & Decision Tree (leaf=10) & 0.701 & 0.727 \\
+Decision Tree leaf size & symmetric & AUC & Decision Tree (leaf=50) & 0.720 & 0.750 \\
+Decision Tree leaf size & class\_dependent & ELA\_40 & Decision Tree & 0.605 & 0.554 \\
+Decision Tree leaf size & class\_dependent & ELA\_40 & Decision Tree (leaf=10) & 0.587 & 0.532 \\
+Decision Tree leaf size & class\_dependent & ELA\_40 & Decision Tree (leaf=50) & 0.561 & 0.490 \\
+Decision Tree leaf size & class\_dependent & AUC & Decision Tree & 0.670 & 0.673 \\
+Decision Tree leaf size & class\_dependent & AUC & Decision Tree (leaf=10) & 0.698 & 0.707 \\
+Decision Tree leaf size & class\_dependent & AUC & Decision Tree (leaf=50) & 0.722 & 0.742 \\
+KNN k & symmetric & ELA\_40 & KNN (k=1) & 0.594 & 0.540 \\
+KNN k & symmetric & ELA\_40 & KNN (k=5) & 0.529 & 0.508 \\
+KNN k & symmetric & ELA\_40 & KNN (k=15) & 0.480 & 0.444 \\
+KNN k & symmetric & AUC & KNN (k=1) & 0.671 & 0.681 \\
+KNN k & symmetric & AUC & KNN (k=5) & 0.729 & 0.718 \\
+KNN k & symmetric & AUC & KNN (k=15) & 0.747 & 0.755 \\
+KNN k & class\_dependent & ELA\_40 & KNN (k=1) & 0.577 & 0.514 \\
+KNN k & class\_dependent & ELA\_40 & KNN (k=5) & 0.537 & 0.471 \\
+KNN k & class\_dependent & ELA\_40 & KNN (k=15) & 0.511 & 0.417 \\
+KNN k & class\_dependent & AUC & KNN (k=1) & 0.681 & 0.704 \\
+KNN k & class\_dependent & AUC & KNN (k=5) & 0.728 & 0.732 \\
+KNN k & class\_dependent & AUC & KNN (k=15) & 0.746 & 0.777 \\
+\bottomrule
+\end{tabular}
+\end{table}

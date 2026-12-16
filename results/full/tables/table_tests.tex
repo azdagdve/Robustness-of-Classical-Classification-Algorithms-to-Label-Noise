@@ -1,0 +1,56 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Hypothesis tests. Friedman: chi-square statistic; Wilcoxon: W, two-sided, Holm-adjusted within each family; median diff. = median of the paired differences (first minus second); rank-biserial r > 0 means the first is larger (for ELA: less robust).}
+\label{tab:table_tests}
+\begin{tabular}{llllrrrrrr}
+\toprule
+Family & Noise & Metric & Comparison & N & Statistic & p & p (adj.) & Median diff. & Rank-biserial r \\
+\midrule
+Main: Friedman & symmetric & ELA\_40 & KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost & 20 & 15.286 & 0.009 & 0.009 & -- & -- \\
+Main (secondary metric): Friedman & symmetric & AUC & KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost & 20 & 19.229 & 0.002 & 0.002 & -- & -- \\
+Main (secondary metric): Friedman & symmetric & RLA\_40 & KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost & 20 & 33.829 & 2.6e-06 & 2.6e-06 & -- & -- \\
+Main: Friedman & class\_dependent & ELA\_40 & KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost & 20 & 22.400 & 4.4e-04 & 4.4e-04 & -- & -- \\
+Main (secondary metric): Friedman & class\_dependent & AUC & KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost & 20 & 24.086 & 2.1e-04 & 2.1e-04 & -- & -- \\
+Main (secondary metric): Friedman & class\_dependent & RLA\_40 & KNN (k=5) vs Naive Bayes vs Decision Tree vs Random Forest vs Logistic Regression vs AdaBoost & 20 & 29.600 & 1.8e-05 & 1.8e-05 & -- & -- \\
+H1 & symmetric & ELA\_40 & Random Forest - Decision Tree & 20 & 8.000 & 4.8e-05 & 4.8e-05 & -0.112 & -0.924 \\
+H1 & class\_dependent & ELA\_40 & Random Forest - Decision Tree & 20 & 2.000 & 5.7e-06 & 1.1e-05 & -0.132 & -0.981 \\
+H1 (secondary metric) & symmetric & AUC & Random Forest - Decision Tree & 20 & 4.000 & 1.3e-05 & 1.3e-05 & 0.100 & 0.962 \\
+H1 (secondary metric) & class\_dependent & AUC & Random Forest - Decision Tree & 20 & 0.000 & 1.9e-06 & 3.8e-06 & 0.095 & 1.000 \\
+H1 (secondary metric) & symmetric & RLA\_40 & Random Forest - Decision Tree & 20 & 20.000 & 7.1e-04 & 9.7e-04 & -0.085 & -0.810 \\
+H1 (secondary metric) & class\_dependent & RLA\_40 & Random Forest - Decision Tree & 20 & 18.000 & 4.8e-04 & 9.7e-04 & -0.067 & -0.829 \\
+H2 & symmetric & ELA\_40 & AdaBoost-d3 - Bagging-d3 & 20 & 93.000 & 0.674 & 1.000 & 0.003 & -0.114 \\
+H2 & class\_dependent & ELA\_40 & AdaBoost-d3 - Bagging-d3 & 20 & 87.000 & 0.522 & 1.000 & -0.022 & -0.171 \\
+H2 & symmetric & AUC & AdaBoost-d3 - Bagging-d3 & 20 & 78.000 & 0.330 & 0.660 & 0.009 & 0.257 \\
+H2 & class\_dependent & AUC & AdaBoost-d3 - Bagging-d3 & 20 & 96.000 & 0.756 & 0.756 & 0.007 & 0.086 \\
+H2 (secondary) & symmetric & ELA\_40 & AdaBoost (stumps) - Random Forest & 20 & 76.000 & 0.294 & 0.307 & -0.004 & 0.276 \\
+H2 (secondary) & class\_dependent & ELA\_40 & AdaBoost (stumps) - Random Forest & 20 & 66.000 & 0.154 & 0.307 & 0.017 & 0.371 \\
+H3 (all datasets) & class\_dependent - symmetric & ELA\_40 & KNN (k=5) [all datasets] & 20 & 96.000 & 0.756 & 1.000 & -0.009 & -0.086 \\
+H3 (all datasets) & class\_dependent - symmetric & ELA\_40 & Naive Bayes [all datasets] & 20 & 100.000 & 0.869 & 1.000 & -0.014 & 0.048 \\
+H3 (all datasets) & class\_dependent - symmetric & ELA\_40 & Decision Tree [all datasets] & 20 & 25.000 & 0.002 & 0.010 & -0.021 & -0.762 \\
+H3 (all datasets) & class\_dependent - symmetric & ELA\_40 & Random Forest [all datasets] & 20 & 85.000 & 0.475 & 1.000 & 0.004 & 0.190 \\
+H3 (all datasets) & class\_dependent - symmetric & ELA\_40 & Logistic Regression [all datasets] & 20 & 87.000 & 0.522 & 1.000 & 0.036 & 0.171 \\
+H3 (all datasets) & class\_dependent - symmetric & ELA\_40 & AdaBoost [all datasets] & 20 & 74.000 & 0.261 & 1.000 & 0.034 & 0.295 \\
+H3 (binary datasets) & class\_dependent - symmetric & ELA\_40 & KNN (k=5) [binary datasets] & 14 & 6.000 & 0.002 & 0.010 & -0.031 & -0.886 \\
+H3 (binary datasets) & class\_dependent - symmetric & ELA\_40 & Naive Bayes [binary datasets] & 14 & 26.000 & 0.104 & 0.416 & -0.034 & -0.505 \\
+H3 (binary datasets) & class\_dependent - symmetric & ELA\_40 & Decision Tree [binary datasets] & 14 & 17.000 & 0.025 & 0.123 & -0.021 & -0.676 \\
+H3 (binary datasets) & class\_dependent - symmetric & ELA\_40 & Random Forest [binary datasets] & 14 & 27.000 & 0.119 & 0.416 & -0.025 & -0.486 \\
+H3 (binary datasets) & class\_dependent - symmetric & ELA\_40 & Logistic Regression [binary datasets] & 14 & 46.000 & 0.715 & 0.926 & -0.014 & -0.124 \\
+H3 (binary datasets) & class\_dependent - symmetric & ELA\_40 & AdaBoost [binary datasets] & 14 & 40.000 & 0.463 & 0.926 & -0.004 & -0.238 \\
+H3 (multi-class datasets) & class\_dependent - symmetric & ELA\_40 & KNN (k=5) [multi-class datasets] & 6 & 0.000 & 0.031 & 0.188 & 0.123 & 1.000 \\
+H3 (multi-class datasets) & class\_dependent - symmetric & ELA\_40 & Naive Bayes [multi-class datasets] & 6 & 2.000 & 0.094 & 0.188 & 0.209 & 0.810 \\
+H3 (multi-class datasets) & class\_dependent - symmetric & ELA\_40 & Decision Tree [multi-class datasets] & 6 & 0.000 & 0.031 & 0.188 & -0.020 & -1.000 \\
+H3 (multi-class datasets) & class\_dependent - symmetric & ELA\_40 & Random Forest [multi-class datasets] & 6 & 0.000 & 0.031 & 0.188 & 0.177 & 1.000 \\
+H3 (multi-class datasets) & class\_dependent - symmetric & ELA\_40 & Logistic Regression [multi-class datasets] & 6 & 1.000 & 0.062 & 0.188 & 0.155 & 0.905 \\
+H3 (multi-class datasets) & class\_dependent - symmetric & ELA\_40 & AdaBoost [multi-class datasets] & 6 & 0.000 & 0.031 & 0.188 & 0.315 & 1.000 \\
+RQ3 Decision Tree leaf size: Friedman & symmetric & ELA\_40 & Decision Tree vs Decision Tree (leaf=10) vs Decision Tree (leaf=50) & 20 & 15.700 & 3.9e-04 & 3.9e-04 & -- & -- \\
+RQ3 Decision Tree leaf size: Friedman & symmetric & AUC & Decision Tree vs Decision Tree (leaf=10) vs Decision Tree (leaf=50) & 20 & 18.900 & 7.9e-05 & 7.9e-05 & -- & -- \\
+RQ3 Decision Tree leaf size: Friedman & class\_dependent & ELA\_40 & Decision Tree vs Decision Tree (leaf=10) vs Decision Tree (leaf=50) & 20 & 9.700 & 0.008 & 0.008 & -- & -- \\
+RQ3 Decision Tree leaf size: Friedman & class\_dependent & AUC & Decision Tree vs Decision Tree (leaf=10) vs Decision Tree (leaf=50) & 20 & 16.900 & 2.1e-04 & 2.1e-04 & -- & -- \\
+RQ3 KNN k: Friedman & symmetric & ELA\_40 & KNN (k=1) vs KNN (k=5) vs KNN (k=15) & 20 & 6.400 & 0.041 & 0.041 & -- & -- \\
+RQ3 KNN k: Friedman & symmetric & AUC & KNN (k=1) vs KNN (k=5) vs KNN (k=15) & 20 & 11.700 & 0.003 & 0.003 & -- & -- \\
+RQ3 KNN k: Friedman & class\_dependent & ELA\_40 & KNN (k=1) vs KNN (k=5) vs KNN (k=15) & 20 & 10.000 & 0.007 & 0.007 & -- & -- \\
+RQ3 KNN k: Friedman & class\_dependent & AUC & KNN (k=1) vs KNN (k=5) vs KNN (k=15) & 20 & 12.400 & 0.002 & 0.002 & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

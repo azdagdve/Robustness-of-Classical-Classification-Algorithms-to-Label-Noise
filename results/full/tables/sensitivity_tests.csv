@@ -1,0 +1,31 @@
+subset,test,noise_type,metric,comparison,n,n_nonzero,statistic,p,correction,p_adj,significant,median_diff,rank_biserial,nemenyi_CD
+all datasets (reference),Friedman (6 main),symmetric,ELA_40,6 main classifiers,20,,15.285714285714278,0.009208803311087269,none,0.009208803311087269,True,,,1.6860827381833905
+all datasets (reference),Friedman (6 main),class_dependent,ELA_40,6 main classifiers,20,,22.399999999999977,0.00043941190992205135,none,0.00043941190992205135,True,,,1.6860827381833905
+all datasets (reference),H1 Wilcoxon,symmetric,ELA_40,Random Forest - Decision Tree,20,20.0,8.0,4.76837158203125e-05,Holm (2),4.76837158203125e-05,True,-0.11195144938397539,-0.9238095238095239,
+all datasets (reference),H1 Wilcoxon,class_dependent,ELA_40,Random Forest - Decision Tree,20,20.0,2.0,5.7220458984375e-06,Holm (2),1.1444091796875e-05,True,-0.13245266564424435,-0.9809523809523809,
+all datasets (reference),H3 Wilcoxon,class_dependent - symmetric,ELA_40,KNN (k=5),20,20.0,96.0,0.7561664581298828,Holm (6),1.0,False,-0.009215158520353789,-0.08571428571428572,
+all datasets (reference),H3 Wilcoxon,class_dependent - symmetric,ELA_40,Naive Bayes,20,20.0,100.0,0.8694877624511719,Holm (6),1.0,False,-0.013760235580697604,0.047619047619047616,
+all datasets (reference),H3 Wilcoxon,class_dependent - symmetric,ELA_40,Decision Tree,20,20.0,25.0,0.001689910888671875,Holm (6),0.01013946533203125,True,-0.020956952893732145,-0.7619047619047619,
+all datasets (reference),H3 Wilcoxon,class_dependent - symmetric,ELA_40,Random Forest,20,20.0,85.0,0.47490501403808594,Holm (6),1.0,False,0.0036966164381559974,0.19047619047619047,
+all datasets (reference),H3 Wilcoxon,class_dependent - symmetric,ELA_40,Logistic Regression,20,20.0,87.0,0.5216732025146484,Holm (6),1.0,False,0.035541715422633055,0.17142857142857143,
+all datasets (reference),H3 Wilcoxon,class_dependent - symmetric,ELA_40,AdaBoost,20,20.0,74.0,0.26109886169433594,Holm (6),1.0,False,0.03362725883988954,0.29523809523809524,
+without texture and GesturePhaseSegmentationProcessed,Friedman (6 main),symmetric,ELA_40,6 main classifiers,18,,13.873015873015845,0.01643647724641206,none,0.01643647724641206,True,,,1.777287258717622
+without texture and GesturePhaseSegmentationProcessed,Friedman (6 main),class_dependent,ELA_40,6 main classifiers,18,,20.76190476190476,0.0008983896302228166,none,0.0008983896302228166,True,,,1.777287258717622
+without texture and GesturePhaseSegmentationProcessed,H1 Wilcoxon,symmetric,ELA_40,Random Forest - Decision Tree,18,18.0,8.0,0.00019073486328125,Holm (2),0.00019073486328125,True,-0.1052788327255953,-0.9064327485380117,
+without texture and GesturePhaseSegmentationProcessed,H1 Wilcoxon,class_dependent,ELA_40,Random Forest - Decision Tree,18,18.0,2.0,2.288818359375e-05,Holm (2),4.57763671875e-05,True,-0.1201227667150282,-0.9766081871345029,
+without texture and GesturePhaseSegmentationProcessed,H3 Wilcoxon,class_dependent - symmetric,ELA_40,KNN (k=5),18,18.0,64.0,0.3692169189453125,Holm (6),1.0,False,-0.01526024019503161,-0.25146198830409355,
+without texture and GesturePhaseSegmentationProcessed,H3 Wilcoxon,class_dependent - symmetric,ELA_40,Naive Bayes,18,18.0,78.0,0.7660293579101562,Holm (6),1.0,False,-0.022782726387497905,-0.08771929824561403,
+without texture and GesturePhaseSegmentationProcessed,H3 Wilcoxon,class_dependent - symmetric,ELA_40,Decision Tree,18,18.0,23.0,0.0047454833984375,Holm (6),0.028472900390625,True,-0.02556915458266118,-0.7309941520467836,
+without texture and GesturePhaseSegmentationProcessed,H3 Wilcoxon,class_dependent - symmetric,ELA_40,Random Forest,18,18.0,82.0,0.8985748291015625,Holm (6),1.0,False,0.002093540073004635,0.04093567251461988,
+without texture and GesturePhaseSegmentationProcessed,H3 Wilcoxon,class_dependent - symmetric,ELA_40,Logistic Regression,18,18.0,83.0,0.932281494140625,Holm (6),1.0,False,0.004170629527995878,0.029239766081871343,
+without texture and GesturePhaseSegmentationProcessed,H3 Wilcoxon,class_dependent - symmetric,ELA_40,AdaBoost,18,18.0,69.0,0.49507904052734375,Holm (6),1.0,False,0.014321428844653594,0.19298245614035087,
+clean BA >= 0.60 for all 6 main classifiers,Friedman (6 main),symmetric,ELA_40,6 main classifiers,14,,16.571428571428555,0.00538857397850793,none,0.00538857397850793,True,,,2.0152543263816605
+clean BA >= 0.60 for all 6 main classifiers,Friedman (6 main),class_dependent,ELA_40,6 main classifiers,14,,21.102040816326507,0.0007748764082455436,none,0.0007748764082455436,True,,,2.0152543263816605
+clean BA >= 0.60 for all 6 main classifiers,H1 Wilcoxon,symmetric,ELA_40,Random Forest - Decision Tree,14,14.0,1.0,0.000244140625,Holm (2),0.000244140625,True,-0.12598092602100255,-0.9809523809523809,
+clean BA >= 0.60 for all 6 main classifiers,H1 Wilcoxon,class_dependent,ELA_40,Random Forest - Decision Tree,14,14.0,0.0,0.0001220703125,Holm (2),0.000244140625,True,-0.1421320801469501,-1.0,
+clean BA >= 0.60 for all 6 main classifiers,H3 Wilcoxon,class_dependent - symmetric,ELA_40,KNN (k=5),14,14.0,48.0,0.8077392578125,Holm (6),1.0,False,-0.00936472839226199,-0.08571428571428572,
+clean BA >= 0.60 for all 6 main classifiers,H3 Wilcoxon,class_dependent - symmetric,ELA_40,Naive Bayes,14,14.0,51.0,0.9515380859375,Holm (6),1.0,False,-0.013760235580697604,0.02857142857142857,
+clean BA >= 0.60 for all 6 main classifiers,H3 Wilcoxon,class_dependent - symmetric,ELA_40,Decision Tree,14,14.0,3.0,0.0006103515625,Holm (6),0.003662109375,True,-0.027962252817877953,-0.9428571428571428,
+clean BA >= 0.60 for all 6 main classifiers,H3 Wilcoxon,class_dependent - symmetric,ELA_40,Random Forest,14,14.0,46.0,0.71484375,Holm (6),1.0,False,0.002093540073004635,0.12380952380952381,
+clean BA >= 0.60 for all 6 main classifiers,H3 Wilcoxon,class_dependent - symmetric,ELA_40,Logistic Regression,14,14.0,41.0,0.5015869140625,Holm (6),1.0,False,0.06307050792431204,0.21904761904761905,
+clean BA >= 0.60 for all 6 main classifiers,H3 Wilcoxon,class_dependent - symmetric,ELA_40,AdaBoost,14,14.0,30.0,0.172607421875,Holm (6),0.863037109375,False,0.04517706170587013,0.42857142857142855,

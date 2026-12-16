@@ -1,0 +1,25 @@
+Setting,Noise,Metric,Classifier,Mean,Median
+Decision Tree leaf size,symmetric,ELA_40,Decision Tree,0.6274221964170696,0.5851533407729529
+Decision Tree leaf size,symmetric,ELA_40,Decision Tree (leaf=10),0.5818916006210764,0.5162205465330683
+Decision Tree leaf size,symmetric,ELA_40,Decision Tree (leaf=50),0.528980176509803,0.4745529668254358
+Decision Tree leaf size,symmetric,AUC,Decision Tree,0.6568423477666439,0.6614395365216963
+Decision Tree leaf size,symmetric,AUC,Decision Tree (leaf=10),0.70119833683343,0.7274542032899683
+Decision Tree leaf size,symmetric,AUC,Decision Tree (leaf=50),0.7198018947555508,0.7497647626870634
+Decision Tree leaf size,class_dependent,ELA_40,Decision Tree,0.6053054857945515,0.5537899103953956
+Decision Tree leaf size,class_dependent,ELA_40,Decision Tree (leaf=10),0.5867559250551848,0.531853207003062
+Decision Tree leaf size,class_dependent,ELA_40,Decision Tree (leaf=50),0.5609415625430735,0.490307790638266
+Decision Tree leaf size,class_dependent,AUC,Decision Tree,0.6699608133395252,0.6729927391253303
+Decision Tree leaf size,class_dependent,AUC,Decision Tree (leaf=10),0.6982588914216021,0.706608798509443
+Decision Tree leaf size,class_dependent,AUC,Decision Tree (leaf=50),0.7224775735910822,0.7423094924691777
+KNN k,symmetric,ELA_40,KNN (k=1),0.59430992035772,0.5396830471070451
+KNN k,symmetric,ELA_40,KNN (k=5),0.5291922976889343,0.5084903455593057
+KNN k,symmetric,ELA_40,KNN (k=15),0.4800820326668312,0.44385654906769545
+KNN k,symmetric,AUC,KNN (k=1),0.6713651315372394,0.6805581239303983
+KNN k,symmetric,AUC,KNN (k=5),0.7294206962505613,0.7184828907933829
+KNN k,symmetric,AUC,KNN (k=15),0.7465573131880994,0.7546272005498322
+KNN k,class_dependent,ELA_40,KNN (k=1),0.5767752001383796,0.5143750290087803
+KNN k,class_dependent,ELA_40,KNN (k=5),0.5370061225682716,0.4710904838051595
+KNN k,class_dependent,ELA_40,KNN (k=15),0.5110438637401762,0.4167897407074678
+KNN k,class_dependent,AUC,KNN (k=1),0.6809628096430155,0.7038480780280589
+KNN k,class_dependent,AUC,KNN (k=5),0.7279895477341707,0.7315182979137242
+KNN k,class_dependent,AUC,KNN (k=15),0.7461919987264948,0.7767347153534969

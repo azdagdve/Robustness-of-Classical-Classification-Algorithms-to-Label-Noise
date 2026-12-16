@@ -1,0 +1,7 @@
+Outcome,Datasets
+rule 6: not in random sample of 20 (seed 2026),25
+selected,20
+rule 1: rows > 10000,16
+rule 4: other view of the same source (lower id kept),6
+rule 2: > 500 features after one-hot,4
+rule 5: best clean balanced accuracy < 1/K + 0.1,1

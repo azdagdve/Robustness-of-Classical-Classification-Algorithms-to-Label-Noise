@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Exploratory Spearman correlations between dataset traits and robustness (mean over the 6 main classifiers). p\_BH: Benjamini-Hochberg over all correlations of the full table (rq2\_spearman\_all.csv, 168 tests). N is small.}
+\label{tab:table_rq2_spearman}
+\begin{tabular}{lllrrrr}
+\toprule
+noise\_type & metric & trait & n & rho & p & p\_BH \\
+\midrule
+symmetric & ELA\_40 & log10(samples) & 20 & -0.035 & 0.885 & 0.982 \\
+symmetric & ELA\_40 & features (one-hot) & 20 & -0.095 & 0.691 & 0.886 \\
+symmetric & ELA\_40 & classes & 20 & -0.268 & 0.253 & 0.722 \\
+symmetric & ELA\_40 & imbalance ratio & 20 & -0.349 & 0.132 & 0.553 \\
+symmetric & RLA\_40 & log10(samples) & 20 & -0.020 & 0.935 & 0.983 \\
+symmetric & RLA\_40 & features (one-hot) & 20 & 0.219 & 0.354 & 0.809 \\
+symmetric & RLA\_40 & classes & 20 & -0.241 & 0.306 & 0.804 \\
+symmetric & RLA\_40 & imbalance ratio & 20 & -0.027 & 0.910 & 0.983 \\
+symmetric & AUC & log10(samples) & 20 & -0.018 & 0.940 & 0.983 \\
+symmetric & AUC & features (one-hot) & 20 & 0.126 & 0.595 & 0.886 \\
+symmetric & AUC & classes & 20 & 0.239 & 0.310 & 0.804 \\
+symmetric & AUC & imbalance ratio & 20 & 0.365 & 0.113 & 0.515 \\
+class\_dependent & ELA\_40 & log10(samples) & 20 & -0.006 & 0.980 & 0.990 \\
+class\_dependent & ELA\_40 & features (one-hot) & 20 & 0.096 & 0.686 & 0.886 \\
+class\_dependent & ELA\_40 & classes & 20 & 0.197 & 0.406 & 0.837 \\
+class\_dependent & ELA\_40 & imbalance ratio & 20 & 0.003 & 0.990 & 0.990 \\
+class\_dependent & RLA\_40 & log10(samples) & 20 & 0.179 & 0.450 & 0.874 \\
+class\_dependent & RLA\_40 & features (one-hot) & 20 & 0.459 & 0.042 & 0.270 \\
+class\_dependent & RLA\_40 & classes & 20 & 0.647 & 0.002 & 0.057 \\
+class\_dependent & RLA\_40 & imbalance ratio & 20 & 0.562 & 0.010 & 0.116 \\
+class\_dependent & AUC & log10(samples) & 20 & 0.005 & 0.985 & 0.990 \\
+class\_dependent & AUC & features (one-hot) & 20 & 0.022 & 0.927 & 0.983 \\
+class\_dependent & AUC & classes & 20 & 0.059 & 0.804 & 0.958 \\
+class\_dependent & AUC & imbalance ratio & 20 & 0.271 & 0.248 & 0.722 \\
+\bottomrule
+\end{tabular}
+\end{table}
