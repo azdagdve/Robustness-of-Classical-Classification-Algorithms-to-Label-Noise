@@ -1,4 +1,4 @@
-# Robustness of Classical Classification Algorithms to Label Noise: An Empirical Benchmark
+# Robustness of Classical Classification Algorithms to Label Noise
 
 Code, results and analysis for the Scientific Writing project (HS 2026, University of Basel) by Azad Ağdeve.
 
